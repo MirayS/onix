@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- `Contributor::getDisplayName()` returns a person's name in natural order ("Ursula K. Le Guin"),
+  never inverted. The order is now `PersonName`, the name parts when `KeyNames` is present,
+  `PersonNameInverted`, then `CorporateName` and `CorporateNameInverted`. `PersonNameInverted`
+  is turned around when it splits unambiguously ("Key, Names" or "Key, Names, Jr.") and returned
+  as is otherwise. Names in Han, Kana or Hangul keep the key name first ("山田 玲子").
+  Previously a contributor with `PersonNameInverted` came out as "Le Guin, Ursula K.", and one
+  with a corporate name as well got the corporate name.
+
+### Added
+
+- `Contributor::getNameParts()` and `MirayS\Onix\Support\PersonNameParts`: the structured name
+  parts, from the name part elements or split from `PersonNameInverted`.
+
 ## 2.0.0
 
 Rewrite of the parser core. Breaking changes throughout.

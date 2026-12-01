@@ -96,7 +96,7 @@ Shortcuts for the fields most people need:
 $product->getIsbn13();
 $product->getTitle();
 $product->getFullTitle();          // title, prefix and subtitle, 3.0 and 3.1 spellings
-$product->getAuthorNames();
+$product->getAuthorNames();        // natural order: "Ursula K. Le Guin", not "Le Guin, Ursula K."
 $product->getDescriptionText();    // plain text of the best available description
 $product->isDeleted();
 
