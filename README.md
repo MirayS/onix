@@ -10,7 +10,7 @@ around `XMLReader` with the object model and code lists generated from the offic
 
 ## Requirements
 
-PHP 8.2+ with `dom`, `libxml`, `xmlreader` and `mbstring`. `zlib` and `zip` are optional and
+PHP 8.3+ with `dom`, `libxml`, `xmlreader` and `mbstring`. `zlib` and `zip` are optional and
 enable reading compressed feeds directly.
 
 ## Installation

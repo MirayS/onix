@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased
+## 3.1.0
+
+### Changed
+
+- Requires PHP 8.3+. Since 2.2.0 the library used typed class constants (`ArrayToDom`), which
+  PHP 8.2 cannot parse, so reading the ONIX JSON expression already failed there with a
+  `ParseError`.
+
+## 3.0.0
 
 ### Changed
 
